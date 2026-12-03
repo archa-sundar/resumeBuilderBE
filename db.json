@@ -1,0 +1,112 @@
+{
+  "resumeDatas": [
+    {
+      "fullName": "Anu",
+      "location": "Thiruvanathapuram",
+      "jobRole": "",
+      "email": "archasundar09@gmail.com",
+      "contactNumber": "8129430156",
+      "linkedinLink": "dhgeueye",
+      "githubLink": "njsadgheu",
+      "degree": "Degree",
+      "university": "Kerala University",
+      "yog": "2022",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "JobRole": "Data Scientist",
+      "id": 2
+    },
+    {
+      "fullName": "Kavya",
+      "location": "Kollam",
+      "jobRole": "",
+      "email": "bsgideuor",
+      "contactNumber": "263278463",
+      "linkedinLink": "bdhejgre",
+      "githubLink": "jkwegq",
+      "degree": "b.tech",
+      "university": "APJ",
+      "yog": "2024",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "JobRole": "Machine Learning Engineer",
+      "id": 3
+    },
+    {
+      "fullName": "Devika",
+      "location": "Kollam",
+      "jobRole": "",
+      "email": "archasundar09@gmail.com",
+      "contactNumber": "787236712564",
+      "linkedinLink": "vdsgfdtyded",
+      "githubLink": "bsahdgg",
+      "degree": "Degree",
+      "university": "College of Kalamasery",
+      "yog": "2024",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST API Development",
+        "Database Design",
+        "MongoDB",
+        "SQL",
+        "Authentication & Authorization",
+        "Server Security",
+        "API Integration",
+        "Git"
+      ],
+      "summary": "Backend developer experienced in building secure and scalable server-side applications. Skilled in REST API development, database management, and ensuring application performance and reliability.",
+      "JobRole": "Backend Developer",
+      "id": 4
+    },
+    {
+      "fullName": "Ammu",
+      "location": "Kollam",
+      "jobRole": "",
+      "email": "ammu123@gmail.com",
+      "contactNumber": "8907363754",
+      "linkedinLink": "dnehgdeyw",
+      "githubLink": "ndjhdgewyt",
+      "degree": "Degree",
+      "university": "SN College Kollam",
+      "yog": "2020",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "JobRole": "Data Analyst",
+      "id": 5
+    }
+  ]
+}
